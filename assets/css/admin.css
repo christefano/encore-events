@@ -1,0 +1,31 @@
+#encore-meta-box fieldset {
+	margin-bottom: 1.5em;
+	padding: 0.75em 1em;
+	border: 1px solid #dcdcde;
+}
+
+#encore-meta-box fieldset fieldset {
+	margin: 0.75em 0;
+	padding: 0.5em 0.75em;
+}
+
+#encore-meta-box legend {
+	padding: 0 0.4em;
+}
+
+#encore-meta-box .encore-field-group[hidden],
+#encore-meta-box [data-encore-for][hidden] {
+	display: none;
+}
+
+/* Measured: #b32d2e is 6.3:1 on white and 5.53:1 on the admin gray #f0f0f1, both above the WCAG AA minimum of 4.5:1. */
+#encore-meta-box .encore-error,
+.encore-run-log .encore-failed td {
+	color: #b32d2e;
+	font-weight: 600;
+}
+
+#encore-preview-output ul {
+	margin: 0.5em 0 0 1.5em;
+	list-style: disc;
+}
